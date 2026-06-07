@@ -38,7 +38,7 @@ int("42")           # 42   (string -> int)
 str(42)             # "42"
 ```
 
-**Learn more →** [Variables](https://pythonbeginner.help/learn/) · [Data Types](https://pythonbeginner.help/learn/)
+**Learn more →** [Variables](https://pythonbeginner.help/learn/python-variables-explained-for-beginners/) · [Data Types](https://pythonbeginner.help/learn/python-data-types-overview/)
 
 ## Strings
 
@@ -55,7 +55,7 @@ s[0:5]              # "hello"  (slicing)
 f"{name} is {age}"  # f-string formatting
 ```
 
-**Learn more →** [Strings](https://pythonbeginner.help/learn/) · [Check for a substring](https://pythonbeginner.help/how-to/how-to-check-if-a-string-contains-a-substring-in-python/)
+**Learn more →** [Strings](https://pythonbeginner.help/learn/python-strings-explained-basics-and-examples/) · [Check for a substring](https://pythonbeginner.help/how-to/how-to-check-if-a-string-contains-a-substring-in-python/)
 
 ## Numbers & Math
 
@@ -68,7 +68,7 @@ f"{name} is {age}"  # f-string formatting
 abs(-5) # 5      round(3.14159, 2)  # 3.14
 ```
 
-**Learn more →** [Numbers](https://pythonbeginner.help/learn/) · [`abs()`](https://pythonbeginner.help/reference/python-abs-function-explained/)
+**Learn more →** [Numbers](https://pythonbeginner.help/learn/python-numbers-explained-int-float-complex/) · [`abs()`](https://pythonbeginner.help/reference/python-abs-function-explained/)
 
 ## Lists
 
@@ -85,7 +85,7 @@ nums[1:3]           # slice
 [x * 2 for x in nums]   # list comprehension
 ```
 
-**Learn more →** [Lists](https://pythonbeginner.help/learn/) · [Add an item](https://pythonbeginner.help/how-to/how-to-add-an-item-to-a-list-in-python/)
+**Learn more →** [Lists](https://pythonbeginner.help/learn/python-lists-explained-beginner-guide/) · [Add an item](https://pythonbeginner.help/how-to/how-to-add-an-item-to-a-list-in-python/)
 
 ## Tuples & Sets
 
@@ -98,7 +98,7 @@ unique.add(4)
 2 in unique             # True
 ```
 
-**Learn more →** [Tuples](https://pythonbeginner.help/learn/) · [Sets](https://pythonbeginner.help/learn/) · [Which to use](https://pythonbeginner.help/learn/)
+**Learn more →** [Tuples](https://pythonbeginner.help/learn/python-tuples-explained/) · [Sets](https://pythonbeginner.help/learn/python-sets-explained/) · [Which to use](https://pythonbeginner.help/learn/when-to-use-lists-vs-tuples-vs-sets-vs-dictionaries/)
 
 ## Dictionaries
 
@@ -113,7 +113,7 @@ for k, v in user.items():
     print(k, v)
 ```
 
-**Learn more →** [Dictionaries](https://pythonbeginner.help/learn/) · [`dict.get()`](https://pythonbeginner.help/reference/python-dictionary-get-method/) · [Check if a key exists](https://pythonbeginner.help/how-to/how-to-check-if-a-key-exists-in-a-dictionary-in-python/)
+**Learn more →** [Dictionaries](https://pythonbeginner.help/learn/python-dictionaries-explained/) · [`dict.get()`](https://pythonbeginner.help/reference/python-dictionary-get-method/) · [Check if a key exists](https://pythonbeginner.help/how-to/how-to-check-if-a-key-exists-in-a-dictionary-in-python/)
 
 ## Conditionals
 
@@ -128,7 +128,7 @@ else:
 label = "even" if n % 2 == 0 else "odd"   # ternary
 ```
 
-**Learn more →** [if / elif / else](https://pythonbeginner.help/learn/)
+**Learn more →** [if / elif / else](https://pythonbeginner.help/learn/python-if-else-and-elif-explained/)
 
 ## Loops
 
@@ -150,7 +150,7 @@ while n > 0:
 # break / continue control the loop
 ```
 
-**Learn more →** [for loops](https://pythonbeginner.help/learn/) · [while loops](https://pythonbeginner.help/learn/) · [`enumerate()`](https://pythonbeginner.help/reference/python-enumerate-function-explained/)
+**Learn more →** [for loops](https://pythonbeginner.help/learn/python-for-loops-explained/) · [while loops](https://pythonbeginner.help/learn/python-while-loops-explained/) · [`enumerate()`](https://pythonbeginner.help/reference/python-enumerate-function-explained/)
 
 ## Functions
 
@@ -165,7 +165,7 @@ greet(name="Ada")         # keyword argument
 square = lambda x: x * x  # lambda (anonymous)
 ```
 
-**Learn more →** [Functions](https://pythonbeginner.help/learn/) · [Default & keyword args](https://pythonbeginner.help/learn/)
+**Learn more →** [Functions](https://pythonbeginner.help/learn/python-functions-explained/) · [Default & keyword args](https://pythonbeginner.help/learn/default-and-keyword-arguments-explained/)
 
 ## Files
 
@@ -180,7 +180,7 @@ with open("log.txt", "a") as f:   # append
     f.write("line\n")
 ```
 
-**Learn more →** [File handling](https://pythonbeginner.help/learn/) · [Append to a file](https://pythonbeginner.help/how-to/how-to-append-to-a-file-in-python/) · [Check if a file exists](https://pythonbeginner.help/how-to/how-to-check-if-a-file-exists-in-python/)
+**Learn more →** [File handling](https://pythonbeginner.help/learn/python-file-handling-basics-read-and-write/) · [Append to a file](https://pythonbeginner.help/how-to/how-to-append-to-a-file-in-python/) · [Check if a file exists](https://pythonbeginner.help/how-to/how-to-check-if-a-file-exists-in-python/)
 
 ## Errors
 
@@ -195,7 +195,7 @@ finally:
     print("Done")
 ```
 
-**Learn more →** [try / except](https://pythonbeginner.help/learn/) · [Common errors & fixes](https://github.com/python-beginner-help/python-error-fixes)
+**Learn more →** [try / except](https://pythonbeginner.help/learn/using-try-except-else-and-finally-in-python/) · [Common errors & fixes](https://github.com/python-beginner-help/python-error-fixes)
 
 ---
 
